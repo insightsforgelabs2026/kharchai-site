@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feedback — KharchAI</title>
+  <meta name="description" content="Report a bug, suggest a feature, or tell us what you think of KharchAI. We read every message.">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#0b5d3b">
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .fb-form { max-width: 560px; margin-top: 1.6rem; }
+    .fb-form label { display: block; font-weight: 700; color: var(--green-900); margin: 1.1rem 0 0.35rem; font-size: var(--step--1); }
+    .fb-form input, .fb-form select, .fb-form textarea {
+      width: 100%; padding: 0.8rem 1rem; font-family: var(--font); font-size: var(--step-0);
+      border: 1px solid var(--line); border-radius: var(--radius-s); background: var(--white); color: var(--ink);
+    }
+    .fb-form textarea { min-height: 140px; resize: vertical; }
+    .fb-form input:focus, .fb-form select:focus, .fb-form textarea:focus {
+      outline: 2px solid var(--green-700); outline-offset: 1px; border-color: var(--green-700);
+    }
+    .fb-form .btn { margin-top: 1.4rem; border: none; }
+    .fb-note { font-size: var(--step--1); color: var(--ink-soft); margin-top: 0.8rem; }
+  </style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="index.html">Kharch<span>AI</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">Menu</button>
+    <nav class="main-nav" id="mainNav">
+      <a class="nav-link" href="index.html#features">Features</a>
+      <a class="nav-link" href="index.html#privacy">Privacy</a>
+      <a class="nav-link" href="index.html#faq">FAQ</a>
+      <a class="btn btn-primary" href="download.html">Download</a>
+    </nav>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <span class="eyebrow">Feedback</span>
+    <h1 style="font-size:var(--step-3);">Found a bug? Tell us.</h1>
+    <p class="section-sub">Beta means you help shape the app. We read every message — usually within a day.</p>
+
+    <!-- Free form backend: FormSubmit. One-time step: the first submission sends a
+         confirmation email to hello@insightsforgelabs.com — click "Activate" once. -->
+    <form class="fb-form" action="https://formsubmit.co/hello@insightsforgelabs.com" method="POST">
+      <input type="hidden" name="_subject" value="KharchAI feedback">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_template" value="table">
+      <input type="text" name="_honey" style="display:none;">
+
+      <label for="fb-type">This is about</label>
+      <select id="fb-type" name="type" required>
+        <option value="bug">A bug — something is broken</option>
+        <option value="idea">An idea — feature suggestion</option>
+        <option value="question">A question</option>
+        <option value="love">Just saying something nice</option>
+      </select>
+
+      <label for="fb-msg">Your message</label>
+      <textarea id="fb-msg" name="message" placeholder="Tell us what happened, or what you wish the app did…" required></textarea>
+
+      <label for="fb-contact">How can we reach you? (optional)</label>
+      <input id="fb-contact" name="contact" type="text" placeholder="Email or WhatsApp number — only if you want a reply">
+
+      <button class="btn btn-primary btn-big" type="submit">Send feedback</button>
+      <p class="fb-note">This form only sends your message to our inbox. No tracking, no cookies, nothing stored on this site. Prefer email? <a href="mailto:hello@insightsforgelabs.com">hello@insightsforgelabs.com</a></p>
+    </form>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <a class="logo" href="index.html">Kharch<span>AI</span></a>
+      <p class="footer-note">Apna Kharcha. Apna AI. · Made in India 🇮🇳</p>
+    </div>
+    <div>
+      <a href="privacy-policy.html">Privacy Policy</a> ·
+      <a href="download.html">Download</a>
+      <p class="footer-note">© <span id="year"></span> KharchAI</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
