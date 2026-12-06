@@ -1,7 +1,7 @@
 {
-  "versionName": "0.1.19-friends-safe",
-  "safeApkUrl": "apk/kharchai-playProtectSafe-0.1.19-friends-safe.apk",
-  "fullSmsApkUrl": "apk/kharchai-fullSms-0.1.19-friends.apk",
+  "versionName": "0.2.0-friends-safe",
+  "safeApkUrl": "apk/kharchai-playProtectSafe-0.2.0-friends-safe.apk",
+  "fullSmsApkUrl": "apk/kharchai-fullSms-0.2.0-friends.apk",
   "flavor": "playProtectSafe",
-  "build": 39
+  "build": 43
 }
