@@ -1,10 +1,10 @@
 {
-  "versionName": "0.2.1-friends-safe",
-  "versionCode": 25,
-  "apkUrl": "https://github.com/insightsforgelabs2026/kharchai-site/raw/main/apk/kharchai-playProtectSafe-0.2.1-friends-safe.apk",
+  "versionName": "0.2.2-friends-safe",
+  "versionCode": 26,
+  "apkUrl": "https://github.com/insightsforgelabs2026/kharchai-site/raw/main/apk/kharchai-playProtectSafe-0.2.2-friends-safe.apk",
   "flavor": "playProtectSafe",
-  "fullSmsVersionName": "0.2.1-friends",
-  "fullSmsVersionCode": 25,
-  "fullSmsApkUrl": "https://github.com/insightsforgelabs2026/kharchai-site/raw/main/apk/kharchai-fullSms-0.2.1-friends.apk",
-  "build": 53
+  "fullSmsVersionName": "0.2.2-friends",
+  "fullSmsVersionCode": 26,
+  "fullSmsApkUrl": "https://github.com/insightsforgelabs2026/kharchai-site/raw/main/apk/kharchai-fullSms-0.2.2-friends.apk",
+  "build": 54
 }
